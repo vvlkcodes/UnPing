@@ -1,0 +1,6 @@
+# Copy to android/key.properties and fill with your release keystore values.
+# Never commit android/key.properties or the keystore file.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=unping
+storeFile=../upload-keystore.jks
